@@ -38,30 +38,6 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-## Run directly from Python
-
-For development/testing, open 3 terminals in the project folder and run:
-
-Terminal 1:
-
-```bash
-python focus_b.py
-```
-
-Terminal 2:
-
-```bash
-python focus_a.py
-```
-
-Terminal 3:
-
-```bash
-python focus_launcher.py
-```
-
-Note: The launcher is coded to start `whack.exe` and `mole.exe`. If you run only `.py` files, start all three scripts manually as shown above.
-
 ## Build standalone executables
 
 Use the included batch file:
